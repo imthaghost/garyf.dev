@@ -9,14 +9,14 @@ query($login: String!) {
     contributionsCollection {
       contributionCalendar {
         totalContributions
-        weeks { contributionDays { date contributionCount } }
+        weeks { contributionDays { date contributionCount contributionLevel } }
       }
     }
   }
 }' --jq '.data.user.contributionsCollection.contributionCalendar
   | { total: .totalContributions,
       updated: (now | strftime("%Y-%m-%d")),
-      weeks: [ .weeks[] | [ .contributionDays[] | [ .date, .contributionCount ] ] ] }' > data/contributions.json.tmp
+      weeks: [ .weeks[] | [ .contributionDays[] | [ .date, .contributionCount, ({NONE:0,FIRST_QUARTILE:1,SECOND_QUARTILE:2,THIRD_QUARTILE:3,FOURTH_QUARTILE:4}[.contributionLevel]) ] ] ] }' > data/contributions.json.tmp
 { printf "window.CONTRIBUTIONS = "; cat data/contributions.json.tmp; printf ";\n"; } > data/contributions.js
 rm data/contributions.json.tmp
 echo "data/contributions.js updated"

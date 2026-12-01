@@ -56,10 +56,10 @@
       col.className = 'contrib-week';
       col.style.setProperty('--c', c);
       if (c < weeks - 22) col.classList.add('older');
-      week.forEach(([date, n]) => {
+      week.forEach(([date, n, l]) => {
         const cell = document.createElement('span');
         cell.className = 'contrib-day';
-        cell.dataset.l = level(n);
+        cell.dataset.l = l ?? level(n); // GitHub's own shade when the data has it
         cell.dataset.d = date;
         cell.dataset.n = n;
         col.appendChild(cell);
