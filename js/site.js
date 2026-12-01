@@ -171,11 +171,11 @@
     chip.addEventListener('pointerenter', (e) => { if (e.pointerType === 'mouse') run(); });
   });
 
-  // Hairline host: mounts one figure into #cluster, plays its tour once the
-  // hero is visible, and gives way the moment a real pointer arrives
+  // Hairline host: mounts the page's one figure into its [data-stage], plays
+  // its tour once the figure is visible, and gives way when a real pointer arrives
   window.hairline = (figure) => {
-    const stage = document.getElementById('cluster');
-    const readEl = document.getElementById('cluster-read');
+    const stage = document.querySelector('.figure [data-stage]');
+    const readEl = stage && stage.closest('.figure').querySelector('output');
     if (!stage || !window.HL) return;
     HL.inject(document);
     stage.setAttribute('data-hairline', figure.name);

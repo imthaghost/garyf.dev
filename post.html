@@ -47,7 +47,10 @@
                 <p>Underlying concepts behind IP-based rate limiting. We then build a Go HTTP client with Tor and SmartProxy to bypass them.</p>
                 <p class="mono" style="margin-top: 16px">2022-03-14 · 5 min read</p>
             </header>
-            <img class="post-cover" src="images/ip.gif" alt="Diagram of requests routed through a data center proxy pool">
+            <figure class="figure post-figure">
+                <div data-stage></div>
+                <figcaption class="figure-meta mono"><span>rotation · move to pick the exit</span><output>rest</output></figcaption>
+            </figure>
             <div class="prose">
 <p>
                                                 This article introduces the underlying concepts behind IP-based rate-limiting when communicating with a service and what can be done to circumvent it.
@@ -135,5 +138,7 @@
 
 <script src="js/main.js"></script>
 <script src="js/site.js"></script>
+<script src="js/hairline/kernel.js"></script>
+<script src="js/hairline/rotation.js"></script>
 </body>
 </html>
