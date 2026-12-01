@@ -217,6 +217,8 @@ main { flex: 1; padding-bottom: 96px; }
   color: var(--text-2);
 }
 
+.page-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 24px; }
+
 .section + .section { margin-top: 64px; }
 
 .section-title {
