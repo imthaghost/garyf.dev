@@ -139,6 +139,38 @@
     layout();
   }
 
+  // PGP fingerprint: hex characters cycle and lock in left to right, like a
+  // decrypt, then the check draws. Hovering the key runs it again.
+  document.querySelectorAll('[data-decrypt]').forEach((el) => {
+    const final = el.dataset.decrypt;
+    const chip = el.closest('.pgp');
+    const hex = '0123456789ABCDEF';
+    let timer = null;
+    const run = () => {
+      if (reduce || timer) return;
+      let frame = 0;
+      chip.classList.add('locking');
+      el.classList.add('scrambling');
+      timer = setInterval(() => {
+        frame++;
+        let out = '', locked = 0;
+        for (let i = 0; i < final.length; i++) {
+          const c = final[i];
+          if (c === ' ' || frame > 4 + i * 1.5) { out += c; locked++; }
+          else out += hex[(Math.random() * 16) | 0];
+        }
+        el.textContent = out;
+        if (locked > final.length * 0.6) el.classList.remove('scrambling');
+        if (locked === final.length) {
+          clearInterval(timer); timer = null;
+          requestAnimationFrame(() => chip.classList.remove('locking'));
+        }
+      }, 40);
+    };
+    setTimeout(run, 500);
+    chip.addEventListener('pointerenter', (e) => { if (e.pointerType === 'mouse') run(); });
+  });
+
   // Hairline host: mounts one figure into #cluster, plays its tour once the
   // hero is visible, and gives way the moment a real pointer arrives
   window.hairline = (figure) => {
