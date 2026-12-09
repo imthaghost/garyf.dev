@@ -1,0 +1,328 @@
+{
+  "rysy": {
+    "lat": 49.1795,
+    "lon": 20.0881,
+    "sizeKm": 9,
+    "viewFrom": 325,
+    "route": [
+      {
+        "lat": 49.2013,
+        "lon": 20.0713,
+        "label": "Morskie Oko",
+        "altitude": 1395
+      },
+      {
+        "lat": 49.199,
+        "lon": 20.0738
+      },
+      {
+        "lat": 49.1965,
+        "lon": 20.0745
+      },
+      {
+        "lat": 49.194,
+        "lon": 20.0735
+      },
+      {
+        "lat": 49.1915,
+        "lon": 20.0748,
+        "label": "Czarny Staw",
+        "altitude": 1583
+      },
+      {
+        "lat": 49.189,
+        "lon": 20.079
+      },
+      {
+        "lat": 49.1865,
+        "lon": 20.0805
+      },
+      {
+        "lat": 49.1838,
+        "lon": 20.0838,
+        "label": "Bula pod Rysami",
+        "altitude": 2054
+      },
+      {
+        "lat": 49.1815,
+        "lon": 20.0865
+      },
+      {
+        "lat": 49.1795,
+        "lon": 20.0881,
+        "label": "Summit",
+        "altitude": 2499
+      }
+    ]
+  },
+  "swinica": {
+    "lat": 49.2194,
+    "lon": 20.0094,
+    "sizeKm": 9.5,
+    "viewFrom": 350,
+    "route": [
+      {
+        "lat": 49.2437,
+        "lon": 20.007,
+        "label": "Murowaniec",
+        "altitude": 1500
+      },
+      {
+        "lat": 49.239,
+        "lon": 20.004
+      },
+      {
+        "lat": 49.234,
+        "lon": 20.002
+      },
+      {
+        "lat": 49.2295,
+        "lon": 20.001,
+        "label": "Zielony Staw",
+        "altitude": 1672
+      },
+      {
+        "lat": 49.225,
+        "lon": 20.002
+      },
+      {
+        "lat": 49.2215,
+        "lon": 20.004,
+        "label": "Świnicka Przełęcz",
+        "altitude": 2051
+      },
+      {
+        "lat": 49.2203,
+        "lon": 20.007
+      },
+      {
+        "lat": 49.2194,
+        "lon": 20.0094,
+        "label": "Summit",
+        "altitude": 2301
+      }
+    ]
+  },
+  "kozi-wierch": {
+    "lat": 49.2184,
+    "lon": 20.0286,
+    "sizeKm": 6,
+    "viewFrom": 120,
+    "route": [
+      {
+        "lat": 49.2137,
+        "lon": 20.0497,
+        "label": "Pięć Stawów hut",
+        "altitude": 1671
+      },
+      {
+        "lat": 49.2132,
+        "lon": 20.046
+      },
+      {
+        "lat": 49.214,
+        "lon": 20.042,
+        "label": "Wielki Staw",
+        "altitude": 1665
+      },
+      {
+        "lat": 49.2145,
+        "lon": 20.038
+      },
+      {
+        "lat": 49.2158,
+        "lon": 20.0335
+      },
+      {
+        "lat": 49.2172,
+        "lon": 20.0305
+      },
+      {
+        "lat": 49.2184,
+        "lon": 20.0286,
+        "label": "Summit",
+        "altitude": 2291
+      }
+    ]
+  },
+  "koscielec": {
+    "lat": 49.2254,
+    "lon": 20.0144,
+    "sizeKm": 7.5,
+    "viewFrom": 10,
+    "route": [
+      {
+        "lat": 49.2437,
+        "lon": 20.007,
+        "label": "Murowaniec",
+        "altitude": 1500
+      },
+      {
+        "lat": 49.24,
+        "lon": 20.011
+      },
+      {
+        "lat": 49.236,
+        "lon": 20.015
+      },
+      {
+        "lat": 49.233,
+        "lon": 20.0175,
+        "label": "Czarny Staw",
+        "altitude": 1624
+      },
+      {
+        "lat": 49.2302,
+        "lon": 20.0145
+      },
+      {
+        "lat": 49.2285,
+        "lon": 20.0125,
+        "label": "Karb",
+        "altitude": 1853
+      },
+      {
+        "lat": 49.2272,
+        "lon": 20.0135
+      },
+      {
+        "lat": 49.2254,
+        "lon": 20.0144,
+        "label": "Summit",
+        "altitude": 2155
+      }
+    ]
+  },
+  "kasprowy-wierch": {
+    "lat": 49.2318,
+    "lon": 19.9816,
+    "sizeKm": 8.5,
+    "viewFrom": 15,
+    "route": [
+      {
+        "lat": 49.253,
+        "lon": 19.987,
+        "label": "Myślenickie Turnie",
+        "altitude": 1360
+      },
+      {
+        "lat": 49.248,
+        "lon": 19.986
+      },
+      {
+        "lat": 49.243,
+        "lon": 19.985
+      },
+      {
+        "lat": 49.2385,
+        "lon": 19.984
+      },
+      {
+        "lat": 49.235,
+        "lon": 19.9828
+      },
+      {
+        "lat": 49.2318,
+        "lon": 19.9816,
+        "label": "Summit",
+        "altitude": 1987
+      }
+    ]
+  },
+  "giewont": {
+    "lat": 49.251,
+    "lon": 19.934,
+    "sizeKm": 6,
+    "viewFrom": 110,
+    "route": [
+      {
+        "lat": 49.2497,
+        "lon": 19.952,
+        "label": "Hala Kondratowa",
+        "altitude": 1333
+      },
+      {
+        "lat": 49.2485,
+        "lon": 19.947
+      },
+      {
+        "lat": 49.247,
+        "lon": 19.941
+      },
+      {
+        "lat": 49.246,
+        "lon": 19.9365
+      },
+      {
+        "lat": 49.2458,
+        "lon": 19.9328,
+        "label": "Kondracka Przełęcz",
+        "altitude": 1725
+      },
+      {
+        "lat": 49.2485,
+        "lon": 19.9338
+      },
+      {
+        "lat": 49.251,
+        "lon": 19.934,
+        "label": "Summit",
+        "altitude": 1894
+      }
+    ]
+  },
+  "kazbek": {
+    "lat": 42.6965,
+    "lon": 44.5185,
+    "sizeKm": 11,
+    "viewFrom": 285,
+    "route": [
+      {
+        "lat": 42.6652,
+        "lon": 44.53,
+        "label": "Bethlemi hut",
+        "altitude": 3653
+      },
+      {
+        "lat": 42.6705,
+        "lon": 44.529
+      },
+      {
+        "lat": 42.676,
+        "lon": 44.526
+      },
+      {
+        "lat": 42.682,
+        "lon": 44.517
+      },
+      {
+        "lat": 42.688,
+        "lon": 44.507
+      },
+      {
+        "lat": 42.696,
+        "lon": 44.501
+      },
+      {
+        "lat": 42.702,
+        "lon": 44.506,
+        "label": "Plateau",
+        "altitude": 4500
+      },
+      {
+        "lat": 42.7,
+        "lon": 44.51
+      },
+      {
+        "lat": 42.6975,
+        "lon": 44.5145
+      },
+      {
+        "lat": 42.6965,
+        "lon": 44.5185,
+        "label": "Summit",
+        "altitude": 5054
+      }
+    ]
+  }
+}
