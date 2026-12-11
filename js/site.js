@@ -1,5 +1,5 @@
-// Site motion: reveal on scroll, counting figures, and the host for the hero's
-// Hairline figure. One easing curve lives in CSS; nothing here loops.
+// Site motion: reveal on scroll and counting figures. One easing curve lives
+// in CSS; nothing here loops. The drawings have their own host in js/figures.
 (() => {
   const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
 
@@ -170,32 +170,4 @@
     setTimeout(run, 500);
     chip.addEventListener('pointerenter', (e) => { if (e.pointerType === 'mouse') run(); });
   });
-
-  // Hairline host: mounts the page's one figure into its [data-stage], plays
-  // its tour once the figure is visible, and gives way when a real pointer arrives
-  window.hairline = (figure) => {
-    const stage = document.querySelector('.figure [data-stage]');
-    const readEl = stage && stage.closest('.figure').querySelector('output');
-    if (!stage || !window.HL) return;
-    HL.inject(document);
-    stage.setAttribute('data-hairline', figure.name);
-    stage.setAttribute('role', 'img');
-    stage.setAttribute('aria-label', figure.means);
-    const svg = HL.mk('svg', { viewBox: '0 0 400 320', 'aria-hidden': 'true' }, stage);
-    const read = {
-      _t: 'rest',
-      get textContent() { return this._t; },
-      set textContent(v) { this._t = String(v ?? ''); readEl.textContent = this._t; },
-    };
-    figure.mount({ stage, svg, read }, figure.range[1]);
-    stage.closest('.figure')?.classList.add('ready');
-
-    if (reduce || !figure.tour) return;
-    let playing = null;
-    const start = () => { if (!playing) playing = HL.tour(stage, figure.tour, () => {}); };
-    const stop = () => { if (playing) { playing.stop(); playing = null; } };
-    const io = new IntersectionObserver(([e]) => (e.isIntersecting ? setTimeout(start, 900) : stop()));
-    io.observe(stage);
-    stage.addEventListener('pointerenter', (e) => { if (e.isTrusted) stop(); });
-  };
 })();
