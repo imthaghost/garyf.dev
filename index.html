@@ -6,15 +6,19 @@
     <meta name="description" content="Gary Frederick is a backend engineer building systems in Go, currently at Pryon.">
     <meta content="width=device-width,initial-scale=1" name="viewport">
     <link rel="icon" href="images/favicon.png">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Gary Frederick">
+    <meta property="og:title" content="Gary Frederick">
+    <meta property="og:description" content="Gary Frederick is a backend engineer building systems in Go, currently at Pryon.">
+    <meta property="og:url" content="https://garyf.dev/">
+    <meta property="og:image" content="https://garyf.dev/images/ghost-avatar.png">
+    <meta name="twitter:card" content="summary">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&amp;family=Geist+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
     <link href="css/site.css" rel="stylesheet">
     <link href="css/figures.css" rel="stylesheet">
-    <script>
-        if (localStorage.getItem('dark-mode') === 'true') {
-            document.documentElement.classList.add('dark');
-        } else {
-            document.documentElement.classList.remove('dark');
-        }
-    </script>
+    <meta name="color-scheme" content="dark">
 </head>
 <body>
 
@@ -26,14 +30,6 @@
         </a>
         <nav class="nav" aria-label="Main"><a href="index.html" aria-current="page">Home</a><a href="resume.html">Resume</a><a href="projects.html">Projects</a><a href="articles.html">Articles</a><a href="hobbies.html">Hobbies</a></nav>
         <div class="header-actions">
-            <div class="theme-toggle">
-                <input type="checkbox" id="light-switch" class="light-switch">
-                <label for="light-switch">
-                    <svg class="icon moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>
-                    <svg class="icon sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
-                    <span class="sr-only">Switch between light and dark</span>
-                </label>
-            </div>
             <a class="btn btn-primary" href="mailto:hello@garyf.dev">Email me</a>
         </div>
     </div>
@@ -44,10 +40,10 @@
         <section class="hero">
             <div class="enter">
                 <p class="handle"><a href="https://github.com/imthaghost">@imthaghost</a><a class="pgp" href="https://github.com/imthaghost.gpg" title="PGP fingerprint 9B46 3288 E273 8E7C 0CE7 B84E 608C C648 35F1 7A58" aria-label="PGP public key, fingerprint ending 608C C648 35F1 7A58"><span class="pgp-tag">pgp</span><span class="pgp-fp" data-decrypt="608C C648 35F1 7A58">608C C648 35F1 7A58</span><svg class="pgp-check" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></a></p>
-                <h1>I build backend systems in Go, currently at Pryon</h1>
-                <p>5+ years building backend services at HashiCorp, Twitch and Pryon</p>
+                <h1>Backend engineer building distributed systems in Go and Rust</h1>
+                <p>Now at Pryon, working on diagnostics and monitoring. Before that at HashiCorp, where I led the first Vault GitHub plugin.</p>
                 <div class="actions">
-                    <a class="btn btn-primary btn-lg" href="mailto:hello@garyf.dev">Email me</a>
+                    <a class="btn btn-primary btn-lg" href="projects.html">See my work</a>
                     <a class="btn btn-secondary btn-lg" href="resume.html">Resume <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
                 </div>
             </div>
@@ -58,32 +54,45 @@
         </section>
 
         <div class="home-body">
-            <div class="github">
-            <section class="pinned reveal" aria-label="Pinned projects">
-                <h2 class="section-title">Pinned</h2>
-                <div class="repos">
-                    <article class="repo">
-                        <h3><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H19a1 1 0 0 1 1 1v18a1 1 0 0 1-1 1H6.5a1 1 0 0 1 0-5H20"/></svg><a class="repo-link" href="https://github.com/blackhole-rs/blackhole"><span class="repo-owner">blackhole-rs/</span>blackhole</a></h3>
-                        <p>Rust implementation of Magic Wormhole, for sending files between computers</p>
-                        <div class="repo-meta mono"><span><i class="lang-dot" style="--lang: #dea584"></i>Rust</span><a class="repo-site" href="https://blackhole.rs">blackhole.rs<svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a></div>
-                    </article>
-                    <article class="repo">
-                        <h3><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H19a1 1 0 0 1 1 1v18a1 1 0 0 1-1 1H6.5a1 1 0 0 1 0-5H20"/></svg><a class="repo-link" href="https://github.com/goclone-dev/goclone"><span class="repo-owner">goclone-dev/</span>goclone</a></h3>
-                        <p>Website cloner that uses Go routines to copy a site to your computer in seconds</p>
-                        <div class="repo-meta mono"><span><i class="lang-dot" style="--lang: #00add8"></i>Go</span><span><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z"/></svg>2.3k</span><span><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="18" r="3"/><circle cx="6" cy="6" r="3"/><circle cx="18" cy="6" r="3"/><path d="M18 9v2c0 .6-.4 1-1 1H7c-.6 0-1-.4-1-1V9"/><path d="M12 12v3"/></svg>416</span></div>
-                    </article>
-                    <article class="repo">
-                        <h3><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H19a1 1 0 0 1 1 1v18a1 1 0 0 1-1 1H6.5a1 1 0 0 1 0-5H20"/></svg><a class="repo-link" href="https://github.com/hashicorp/vault"><span class="repo-owner">hashicorp/</span>vault</a></h3>
-                        <p>Secrets management, encryption as a service and privileged access management</p>
-                        <div class="repo-meta mono"><span><i class="lang-dot" style="--lang: #00add8"></i>Go</span><span><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z"/></svg>36.6k</span><span><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="18" r="3"/><circle cx="6" cy="6" r="3"/><circle cx="18" cy="6" r="3"/><path d="M18 9v2c0 .6-.4 1-1 1H7c-.6 0-1-.4-1-1V9"/><path d="M12 12v3"/></svg>4.8k</span></div>
-                    </article>
-                    <article class="repo">
-                        <h3><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H19a1 1 0 0 1 1 1v18a1 1 0 0 1-1 1H6.5a1 1 0 0 1 0-5H20"/></svg><a class="repo-link" href="https://github.com/imthaghost/scdl"><span class="repo-owner">imthaghost/</span>scdl</a></h3>
-                        <p>SoundCloud music downloader</p>
-                        <div class="repo-meta mono"><span><i class="lang-dot" style="--lang: #00add8"></i>Go</span><span><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z"/></svg>85</span><span><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="18" r="3"/><circle cx="6" cy="6" r="3"/><circle cx="18" cy="6" r="3"/><path d="M18 9v2c0 .6-.4 1-1 1H7c-.6 0-1-.4-1-1V9"/><path d="M12 12v3"/></svg>15</span></div>
-                    </article>
+            <section class="reveal" aria-labelledby="work-title">
+                <h2 class="section-title" id="work-title">Projects</h2>
+                <div class="work">
+                    <a class="work-card" href="projects.html#cordee-title" data-work="route">
+                        <div class="work-art work-map">
+                            <!-- contours:start --><svg viewBox="0 0 300 160" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><path class="thin" d="M-10 -10L310 -10L310 170L-10 170ZM-10 -10L310 -10L310 170L-10 170ZM-10 -10L310 -10L310 170L50.8 170L44 162.3L37.1 156L30 146L16 134.6L10 130.6L8 132.5L6.7 136L5.9 140L6.3 142L11.4 152L14.2 160L20.2 170L-10 170ZM-10 -10L310 -10L310 170L185.3 170L185.8 166L186.7 164L190 160L192 156L192 152L190.9 148L191.5 146L196 140.1L200 133.6L202.8 120L204.4 116L208 109L208.4 106L208 103.9L206 101.8L193.7 96L190 95.3L186 95.9L183.5 98L182 100.7L179.5 108L177.9 122L178.5 128L178.3 134L180 138L183.1 142L185.5 146L185.5 148L181.1 156L180 159.8L179.7 164L178.8 166L174.9 170L59.2 170L56.6 166L50 160L46.4 156L37.3 142L33.6 138L27.3 130L21.4 124L18.8 120L16.5 112L14.6 100L15.3 86L18.5 72L18.2 68L16 64.2L8 56.2L4 54.3L0 54.3L-2.4 56L-4 58.5L-6 63.2L-8.6 72L-10 79.9ZM-10 144L-10 143.4L-7.9 146L-3.1 156L3.3 164L7.1 170L-10 170ZM-10 -10L310 -10L310 170L210.2 170L210.7 164L214.7 150L215.4 142L216.4 138L221.8 130L225.5 120L226.7 118L228.8 116L236 112.2L237.7 110L239.4 104L239.1 102L237.3 100L230 98L225 94L218 89.9L215.9 88L212 81.9L210 80.3L204 78L198 76.9L191.4 74L184 73.9L178 73.2L176.3 72L174.2 62L172.4 58L170 54.3L166 50.9L164 50.1L160 49.7L154 51L150 53L148 56.5L146.7 62L146.9 68L148 72.2L154 81.5L156.1 84L160.8 88L161.8 90L160.6 100L161.8 114L161.5 118L155.6 142L154.6 150L148.4 170L103.8 170L100 167.1L96 166.2L94 166.6L92.1 168L91 170L72.5 170L69.5 162L67.9 160L56.4 152L54.4 150L50 144L46 135.5L42.6 130L38.9 126L31.8 120L30 118L27.6 114L25.9 108L26.4 100L25.9 90L26.2 86L28 82.3L30 80.6L38 76.3L40 74.6L43 70L43 68L42 66.6L40 65.7L34 66.5L32 65.1L25.8 56L18 47.8L10 36.1L2.9 28L1.7 26L1.4 24L4.1 16L4 12.9L3.2 10L1.9 8L0 6.3L-3.9 4L-8 3.1L-10 3.4ZM-7.8 -10L310 -10L310 168.5L308.6 170L217.1 170L217.8 164L221.2 154L222 145.9L224 140.5L230.1 134L240.2 126L244 121.3L245.8 118L247.5 112L247.8 108L247.6 106L246.1 102L240 93.5L238 92.1L232 92.6L230 92.2L220 87.5L218 85.5L215.1 78L214 76.9L212 76.1L206 75.4L200 73.6L196.9 72L194 69.6L192 68.9L188 68.7L185.4 68L183.2 66L176.5 56L170 47.8L166 44.3L160 40L156 38.4L154 38.7L150 40.4L145.9 44L144 46.5L142 50.5L140 55.2L139.4 58L139.6 62L140.8 68L146.9 84L152 94.3L156.1 108L156.7 112L156 116.8L148.5 142L146.3 154L143.2 162L140.9 170L116.9 170L112 164.5L107.1 160L106 158L104.9 154L104.4 146L102.3 134L100 130.6L96 126.4L94 126L92 127.6L89.4 132L88.8 136L88.6 144L87.4 150L85.4 156L84.9 164L84.4 166L82 168L80 167.3L72 156.9L64 153.1L58 148.7L56 146.6L52.9 142L48 131L46 127.5L42 122.3L34 115L32.1 112L31.5 110L31.3 106L31.8 102L35.3 90L37 88L49.6 78L52 75.2L54.9 68L60 62.2L61 60L61.6 56L60 50.7L58 48L54 44.9L44 42L40 42.3L32 46.4L28 47.6L24 47.1L20 44.5L18 42L15.9 38L13.8 30L13.6 26L15.1 18L15.3 12L16.2 6L15.6 4L8 -3.6L4.2 -6L0 -7.7L-4 -8.3ZM9.3 -10L310 -10L310 39.6L304 40.8L300 42.8L295.9 48L295.2 52L295.5 56L296.2 58L297.8 60L310 66.3L310 155.8L304 162.6L300 165.6L298 166.4L292 166.8L284 169.3L278 169.4L275.6 170L224.2 170L226 164L230 156L230.6 148L231.1 146L233.2 142L236.6 138L244.6 132L248.6 128L251.4 124L259.6 110L258.2 108L254 105.1L250 100.4L245.6 94L243.3 88L242 86.3L240 85.8L232 88.1L230 88.2L224.1 86L221.9 84L219.6 78L218.2 76L216 74.1L214 73.3L208 73L204 71.6L201.8 70L198 63.3L196 61.6L194 61.1L188 61L186 60.3L184 58.7L175.2 48L169.4 42L158 34.4L156 33.4L152 32.6L150 32.9L147.6 34L144 37L141.5 40L138.8 46L136.2 54L135.4 58L135.4 66L136 70L140 79.9L145.4 96L147.9 102L149.2 108L149.4 112L148.1 118L144.6 126L143 134L140.4 142L138.6 152L135.1 160L133.5 166L132.3 168L130 169L128 168.7L124 167L122 165.5L118.8 162L115.2 156L111.5 146L109.7 140L109.3 136L110.4 122L114.1 110L114.1 106L112.9 100L110.9 94L108 89.2L106 87.4L97.9 84L96 83.5L94 83.9L88.3 88L86.7 90L83.7 98L82.4 108L81.6 120L79.3 132L80.1 144L78.3 150L76 151.9L74 152L70 151.2L66 149.7L60 145.6L56 140.7L49 124L46 118.5L40 110L38.6 106L38.6 104L42.2 94L44.3 90L56 78L62.3 70L64.5 66L65.5 62L65.7 58L65.2 54L62.8 44L62.5 34L67.1 28L70.3 22L70.4 20L68 17.9L64 17.4L62 18L60 19.7L54 27.5L52 29.1L44 33.1L30 38.7L24 40.7L22 40.4L20.3 38L19.7 32L20 28L21.6 20L22.8 10L22.2 4L20.4 0L18 -3.1L12.5 -8ZM17.1 -10L292.7 -10L304 -4.4L310 0.4L310 36.6L302 37.8L290 40.7L288 40.5L284 38.8L282 39.6L280 41.6L278.5 44L278 46L278.4 48L279.8 50L283.5 54L288 61.6L291.9 66L296 68.3L304 70.4L310 74.7L310 133.9L307.2 138L302.2 150L300 152.9L298 153.9L286 154.4L280 155.8L276 157.5L267.7 162L262 167.1L259.6 170L231.5 170L236.7 160L239.3 150L243.4 142L244.9 140L251.3 134L261.4 122L268 115.9L276 109.5L286.2 98L288.6 94L288.9 92L287.6 88L284.4 84L280 80.3L276 78.1L274 77.7L272 78L270 79.2L260 87.6L256 89.3L252 89.3L250 88.4L248 85.9L246 80.4L244 79L242 79.5L234 82.8L230 83.2L227.9 82L225.3 76L223.8 74L216 70.5L210 69.9L208 69.2L206.5 68L205 64L203.6 56L202 54.1L200 53.8L192 54.3L186 52.3L182 49.3L173.1 40L168.1 36L156 29.7L152 28.4L150 28.3L146 29.3L144 30.4L140 33.5L138.3 36L136 42L131.9 58L130.8 68L131.5 74L138 91.9L140.2 102L143 108L143.5 110L143.4 112L142.2 116L139.5 122L136.8 130L131.1 144L130 152.8L128 154.9L126 155.5L124 155.3L122 154L120 150.8L115.9 140L115.7 136L116.3 126L116.8 124L120.2 116L121.5 110L121.2 106L119.7 98L118 92.5L116 89.8L110 85.1L98 79.7L94 78.4L90 78.5L88 79.4L86 81.1L82.8 86L77.4 102L77 106L76.9 114L75.1 128L72.9 136L72 142.7L71.2 144L70 144.7L66 143.6L62 141L59.4 138L57.7 134L55.9 126L52.7 118L46.2 106L46.1 102L47.8 96L50.1 92L58 83.2L63.7 76L70.1 70L73 66L73.3 64L69.7 56L68 49.8L67.6 46L72.8 32L74 29.8L79.7 24L80.8 22L81.4 18L80.9 16L79.8 14L77.7 12L72 7.8L70 6.9L66 7.1L58 12.1L49.5 22L42 27.4L40 28.3L36 29.1L30.7 28L28 25.5L28 10L26.7 4L25 0L22.5 -4ZM26.1 -10L128.1 -10L129.8 -6L132 -3L134 -1.6L138 -0.9L141.2 -2L150 -6.5L154 -6.7L162 -5.6L166 -5.5L170 -7L173.2 -10L191.8 -10L192.7 0L193.7 4L195.6 8L198.9 12L205.1 18L218.1 26L223.4 30L232 37.6L236 38.7L246.3 36L249 32L252.5 28L254.4 24L254.7 18L254.1 14L248.7 2L245.5 -10L265 -10L271.5 -2L274 0L290 5.9L300 10.4L304 12.7L310 17.5L310 29.1L302 30.9L300 30.8L296 29L294 28.5L284 28.4L276 29.6L272 30.7L270 31.8L266.5 36L265.1 40L265.2 46L267.7 58L267.8 60L267 62L264.4 64L260 66.3L252 67.8L248 66.6L246 66.7L240 68.7L238 68.3L234 66.2L224.4 64L220.2 62L217.9 60L215.5 56L210.3 50L208 48.2L198 44.6L192 44.1L188 42.7L184.7 40L179 34L176 31.4L168 26.1L162 23.1L157.7 20L154 18.8L146 18.9L142 20.3L138 22.9L134.6 26L131.7 30L129.5 36L126.9 48L124.1 58L122 71.4L120 74.6L118 75.7L116 75.8L106 74L104 73.2L102 71.6L99.9 68L99.6 64L102.4 56L102.6 52L102 49.5L97.6 42L97.2 40L98.1 34L97.8 30L96 24L90.9 12L87 6L85.1 2L81.8 -2L78 -4.1L72 -5.2L68 -6.9L66 -6.9L62 -4.7L52 -0.8L50 1.5L48 5.1L44 9.8L42 11.4L40 11.3L38 9.3ZM305.2 90L306 89.4L310 93.3L310 108.2L308.1 106L307.5 96ZM62.6 100L64 98.1L65.2 100L65.4 106L64 109.9L62 109.3L60.6 106L60.6 104L62 100.5ZM293.3 116L296 115.6L296.8 116L297.4 118L293.6 134L292.3 138L291 140L290 140.8L284 141L280 142.1L262 151.8L260 152.8L258 152.6L256.9 150L257.8 146L261.2 140L265.8 134L272 128.9L280.7 124L288.7 118ZM30.5 -10L64.6 -10L62 -8.8L56 -7.7L54 -6.8L50 -3.6L46 1.7L44 3L42 3.6L40 3.1L38 1.3L34 -4.2ZM69.4 -10L121.6 -10L123.5 -4L126 -0.1L137 10L137.7 12L136.1 16L128.9 24L126.1 28L125 32L123.6 44L122 51.1L120 56L118 59.1L116 61.1L114 61.9L112 61L111.5 60L106.2 46L101.9 28L94 10L89.4 2L85.8 -2L82 -5ZM258.6 0L260 -0.4L262 -0.3L266 1.1L272 5.3L297.6 18L300.3 20L300.9 22L294 24L284 25.4L278 25.3L272 26.4L266.8 28L262 30.6L261.2 30L261 24L257.1 4L257.2 2ZM149.9 2L154 1L166 3.2L172 3.1L180 1.6L182 1.8L184 2.7L186 4.6L192 13.9L194 16L206 26.1L216 30.8L226 39.4L230 41.9L236 42.8L246 41.8L250 40.6L256 37.2L258 36.7L260 41.9L261.2 48L261.6 52L261.1 56L260.1 58L258 60L252 62.2L242 62.9L236 61.5L230 61.3L226.1 60L220.2 56L216.7 52L210 45.8L200 42L192.1 40L190 38.9L186.7 36L181.2 30L178 27.5L160 16.1L152 12.8L147 10L144.5 8ZM36 -10L47 -10L47.6 -8L46.4 -4L44 -2L42 -2.1L39.7 -4ZM77.6 -10L100.8 -10L101 -8L102 -7.1L104 -6.5L108 -6.6L112 -7.7L114 -7.6L116.1 -6L121.1 6L124.7 10L125.4 12L125.5 14L124.8 16L120 21.7L119.2 24L118.7 28L119.9 36L119.8 42L118.2 48L116 50.2L114 50.2L112 48.5L110 44.8L108.7 40L107.1 30L99.7 16L97.6 10L95.1 0L93.1 -2ZM167.7 12L168 11.4L170 10.6L174 11.4L180 11.2L182 11.6L184 12.8L186 15.2L188.4 20L190 21.6L195.2 24L197.5 26L198.8 28L200.5 34L198 35.3L196 35.3L192 34L190 31.8L186 24.4L184 23.1L174 19.7L171.9 18ZM217.8 42L220 42.1L221.9 44L224.3 48L224 49.2L220 48.3L218 46.5L217 44ZM224.5 50L226 49.4L232 48.8L246 48.6L250 49.2L252 50L252.6 52L251.4 54L246.7 56L242 56.6L236 56.5L232.6 56L230 54.7L226.7 52L226 50.8ZM105.7 4L108 2.6L110 3L112 6L113.9 12L114.1 16L113.7 18L112 21.6L110 22.4L108 21.1L104 16.8L102.7 14L102.5 10L104 6.4Z"/><path class="heavy" d="M-10 -10L310 -10L310 170L201.9 170L204.5 160L208.7 138L213.1 126L215 116L219 106L219.1 102L216.5 96L212 90.2L210 88.4L198 82.5L194 81.4L186 80.3L182 81.6L178 85.1L172 93.5L170 98L167.8 108L167.4 116L164.8 138L162.9 144L161.3 152L158.3 160L155.5 170L65.7 170L63.2 164L62 162.5L54 156.4L50 152L42 137.9L40 135.2L26 120.4L22.5 114L21.1 110L20.4 106L20.7 98L20.3 86L21.8 80L25.2 74L25.7 70L24.6 64L22.6 60L12 48.3L0 39L-2 37.9L-4 37.8L-6 38.3L-10 41ZM21.9 -10L197.1 -10L197.4 -8L201.9 2L207.8 10L216 17.3L226 22L232.3 28L234 29.1L236 29.5L238 28.8L240 26.2L242.8 20L243.4 16L242.7 12L239.6 4L237 -6L236.6 -10L273.3 -10L276 -7.4L278.2 -6L292 -1.4L304 4.4L310 8.7L310 33.5L300 35L298 34.7L292.5 32L290 31.4L286 31.2L282 31.5L274.6 34L272 35.8L270 38.6L268.8 42L268.7 44L269.5 48L272 52.9L280.9 62L288 71.8L290 73.4L294 75L302 76.5L306 79.1L310 82.8L310 117.2L306.1 120L304 123.3L297 144L295.7 146L294 147.3L292 147.8L286 146.9L284 147.1L266 156.1L258 162.4L252.4 170L239.8 170L244.6 164L245.6 162L246.9 152L248.6 148L255.9 138L264 128.1L270 122.6L278 117.5L284 112L292 107.1L298 104.1L300 102.3L301.2 100L301.3 98L300.6 96L296 88.4L290 80.7L282 74L278 72L274 70.9L270 71.6L254 77.5L252 76.7L250.2 74L248 72L246 72.2L238 76L234.9 76L234 75.7L232.5 74L229.7 70L228 69L220 67L212.3 64L211.2 62L210.7 58L209.5 54L208 51.7L206 50.3L198 47.9L196 47.7L192 48.6L190 48.5L188 47.8L184 45.1L174 35.2L168 31.2L154 24.3L148 24.2L142.4 26L138 29.1L135.7 32L134 36L128.1 58L127.3 66L127.5 78L126.6 84L126 86.5L124 87.6L114.9 82L102 77.3L94 72.3L88.6 70L87.8 68L88.1 64L87.8 62L86.5 60L84 58.4L78 56.9L76 55.6L75 54L74.5 52L74.7 48L75.6 44L76.6 42L81.1 34L83.7 32L88.1 30L89.7 28L90.2 26L89.9 22L86.8 14L85.6 12L80.2 6L78 1.5L76.8 0L68 -1.9L66 -1.5L62 0.2L54 5.1L49.7 10L45.3 18L42 20.4L40 20.7L38 19.6L35.1 16L28.7 0L26 -4.7ZM71.6 78L76 76.1L78 76.2L79.2 78L79.3 80L72.9 102L72.1 112L69.4 124L68 127.6L66 128.9L64 126.9L56 114L53.6 108L52.9 104L53.8 100L55.8 96L61.9 88L65.8 82L68 79.9ZM130 108L132 107.9L134 110.5L134.8 114L134.2 118L131.6 126L128 133.3L126 135.4L124 135.5L123.4 134L123.4 132L124.6 122Z"/><path class="route" pathLength="1" d="M189.9 145L178.3 131.9L173.9 116.8L176.3 101L169.4 86.1L151 72.5L143.3 57.8L128.3 42.6L115.9 29.6L108.2 18"/><circle class="camp" cx="189.9" cy="145" r="2"/><circle class="camp" cx="169.4" cy="86.1" r="2"/><circle class="camp" cx="128.3" cy="42.6" r="2"/><circle class="summit" cx="108.2" cy="18" r="3"/></svg><!-- contours:end -->
+                            <p class="work-read mono"><span>Rysy · High Tatras</span><output data-from="1395" data-to="2499">2,499 m</output></p>
+                        </div>
+                        <div class="work-body">
+                            <p class="mono"><img class="cordee-mark" src="images/logo-cordee.svg" width="30" height="12" alt="">Now · private testing</p>
+                            <h3>Cordee <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg></h3>
+                            <p>An app for finding mountain partners. Routes are drawn on 3D terrain built from open lidar and elevation data, served by a Go server.</p>
+                        </div>
+                    </a>
+                    <a class="work-card" href="projects.html#blackhole-title" data-work="code">
+                        <div class="work-art work-hole">
+                            <canvas aria-hidden="true"></canvas>
+                            <p class="work-read mono"><span>send ./report.pdf</span><output data-scramble="7-clockwork-crossover">7-clockwork-crossover</output></p>
+                        </div>
+                        <div class="work-body">
+                            <p class="mono"><i class="lang-dot" style="--lang: #dea584"></i>Rust · open source</p>
+                            <h3>Blackhole <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg></h3>
+                            <p>End-to-end encrypted file transfer. SPAKE2 key exchange on a short code, crypto compiled to WebAssembly, and a relay that only ever sees ciphertext.</p>
+                        </div>
+                    </a>
+                    <a class="work-card" href="https://github.com/goclone-dev/goclone" data-work="clone">
+                        <div class="work-art work-clone">
+                            <svg viewBox="0 0 300 160" preserveAspectRatio="xMidYMid meet" aria-hidden="true"><g transform="translate(34 18)"><rect x="0" y="0" width="92" height="104" rx="5"/><path d="M0 14H92"/><circle cx="8" cy="7" r="1.6"/><path d="M62 7H84"/><rect x="9" y="23" width="74" height="26" rx="2.5"/><path d="M9 58H56"/><path d="M9 65H44"/><rect x="9" y="74" width="21" height="20" rx="2"/><rect x="35.500" y="74" width="21" height="20" rx="2"/><rect x="62" y="74" width="21" height="20" rx="2"/></g><path class="lane" d="M130 44H170"/><circle class="job" cx="130" cy="44" r="2" style="--d: 0ms"/><path class="lane" d="M130 62H170"/><circle class="job" cx="130" cy="62" r="2" style="--d: 260ms"/><path class="lane" d="M130 80H170"/><circle class="job" cx="130" cy="80" r="2" style="--d: 120ms"/><path class="lane" d="M130 98H170"/><circle class="job" cx="130" cy="98" r="2" style="--d: 420ms"/><rect class="ghost" x="174" y="18" width="92" height="104" rx="5"/><g class="copy" transform="translate(174 18)"><rect x="0" y="0" width="92" height="104" rx="5" style="--d: 120ms"/><path d="M0 14H92" style="--d: 270ms"/><circle cx="8" cy="7" r="1.6" style="--d: 480ms"/><path d="M62 7H84" style="--d: 630ms"/><rect x="9" y="23" width="74" height="26" rx="2.5" style="--d: 180ms"/><path d="M9 58H56" style="--d: 420ms"/><path d="M9 65H44" style="--d: 720ms"/><rect x="9" y="74" width="21" height="20" rx="2" style="--d: 330ms"/><rect x="35.500" y="74" width="21" height="20" rx="2" style="--d: 780ms"/><rect x="62" y="74" width="21" height="20" rx="2" style="--d: 570ms"/></g></svg>
+                            <p class="work-read mono"><span>goclone &lt;url&gt;</span><output data-parts="10">10 / 10 files</output></p>
+                        </div>
+                        <div class="work-body">
+                            <p class="mono"><i class="lang-dot" style="--lang: #00add8"></i>Go · open source</p>
+                            <h3>goclone <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></h3>
+                            <p>A website cloner. It fetches a site’s pages, styles, scripts and images on concurrent goroutines and copies the whole thing to your computer in seconds.</p>
+                        </div>
+                    </a>
                 </div>
             </section>
+
             <section class="contrib reveal" aria-label="GitHub contributions in the last year">
                 <div class="contrib-head">
                     <h2 class="section-title"><span id="contrib-total">2,566</span> contributions in the last year</h2>
@@ -96,15 +105,14 @@
                     <div class="legend" aria-hidden="true"><span class="mono">Less</span><span class="contrib-day" data-l="0"></span><span class="contrib-day" data-l="1"></span><span class="contrib-day" data-l="2"></span><span class="contrib-day" data-l="3"></span><span class="contrib-day" data-l="4"></span><span class="mono">More</span></div>
                 </div>
             </section>
-            </div>
 
             <section class="about reveal">
                 <div>
                     <h2 class="section-title">About</h2>
                     <p class="prose-sm">
-                        I’m a backend engineer with 5+ years of experience across a variety of domains. I’ve focused on
-                        performance and scalability, microservice orchestration, monitoring and platform development,
-                        while tinkering with machine learning and all things cloud native.
+                        I’ve worked on backend systems since 2020: secrets management on HashiCorp Vault, server
+                        tooling for video at Twitch, and now diagnostics and monitoring at Pryon. Most of it is Go,
+                        some of it Rust. Away from the keyboard I’m usually in the mountains, often with my husky.
                     </p>
                 </div>
                 <div class="deck-wrap">
@@ -119,38 +127,13 @@
                     <p class="deck-meta mono"><span class="deck-hint">Hover to spread · click to shuffle</span><output id="deck-read">1 / 6</output></p>
                 </div>
             </section>
-
-            <section class="reveal">
-                <h2 class="section-title">Currently</h2>
-                <div class="role" style="max-width: 44rem">
-                    <div class="logo-tile"><img src="images/logo-pryon.svg" width="22" height="22" alt="Pryon"></div>
-                    <div>
-                        <p class="mono">2023-12 → now</p>
-                        <p class="role-title">Software engineer, backend</p>
-                        <p class="role-org"><a class="link" href="https://www.pryon.com/">Pryon</a></p>
-                        <p class="role-note">A diagnostic service in Go wired into Prometheus and Alertmanager, a gRPC API for error code reporting, and Yugabyte schema migrations with golang-migrate.</p>
-                    </div>
-                </div>
-            </section>
-
-            <section class="reveal">
-                <h2 class="section-title">Previously</h2>
-                <ul class="log">
-                    <li><span class="mono">2021-09 → 2023-12</span><span class="org">HashiCorp Vault</span><span class="what">Database plugins and the first Vault GitHub plugin</span></li>
-                    <li><span class="mono">2021-05 → 2021-09</span><span class="org">Twitch</span><span class="what">Go services for EC2 server management</span></li>
-                    <li><span class="mono">2020-11 → 2021-05</span><span class="org">PaySplit</span><span class="what">Rewrote the server from TypeScript to Go</span></li>
-                    <li><span class="mono">2020-11 → 2021-02</span><span class="org">Bitski</span><span class="what">Rust services and an HSM SDK for crypto wallets</span></li>
-                    <li><span class="mono">2020-08 → 2020-11</span><span class="org">ZLeague</span><span class="what">Led backend for Call of Duty tournament software</span></li>
-                </ul>
-                <a class="more" href="resume.html">Full resume <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
-            </section>
         </div>
     </div>
 </main>
 
 <footer class="site-footer">
     <div class="container">
-        <span class="mono">garyf.dev</span>
+        <span class="mono">garyf.dev<span class="colophon"> · hand-written HTML and CSS, no framework · <a href="https://github.com/imthaghost/garyf.dev">source</a></span></span>
         <div class="footer-links">
             <a href="https://github.com/imthaghost"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.4 5.4 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"/><path d="M9 18c-4.51 2-5-2-7-2"/></svg><span>GitHub</span></a>
             <a href="https://www.linkedin.com/in/frederickgary"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect width="4" height="12" x="2" y="9"/><circle cx="4" cy="4" r="2"/></svg><span>LinkedIn</span></a>
@@ -159,7 +142,6 @@
     </div>
 </footer>
 
-<script src="js/main.js"></script>
 <script src="data/contributions.js"></script>
 <script src="js/site.js"></script>
 <script src="js/figures/kit.js"></script>
