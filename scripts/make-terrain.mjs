@@ -9,8 +9,8 @@
 //   route         trail waypoints [{ lat, lon, label? }], start to summit; labelled ones become camps
 //   gpx           (instead of route) path to a GPX track; put the labels in `camps: [{ lat, lon, label }]`
 //
-// It writes data/terrain/<name>.js (heights, route and camps).
-// Then list the peak in data/mountains.js so it shows on the hobbies page.
+// It writes public/terrain/<name>.json (heights, route and camps).
+// Then list the peak in data/mountains.json so it shows on the hobbies page.
 // Needs Node 18 or newer, and nothing else.
 // Elevation: Mapzen Terrain Tiles on AWS Open Data, about 25 m per pixel at this zoom.
 import fs from 'node:fs/promises';
@@ -209,14 +209,14 @@ const camps = (peak.camps ?? waypoints.filter((p) => p.label)).map((p) => {
 });
 const summitMetres = Math.round(elevation(lat0, lon0));
 
-// One plain script per peak, so the page needs no fetch and works from a file:// URL too.
-const meta = { size: N, sizeKm, min: Math.round(min), max: Math.round(max), summit: toGrid({ lat: lat0, lon: lon0 }).map(round), route, camps };
-await fs.mkdir(path.join(root, 'data/terrain'), { recursive: true });
-await fs.writeFile(
-  path.join(root, `data/terrain/${name}.js`),
-  `// Built by scripts/make-terrain.mjs. Do not edit by hand.\n(window.TERRAIN ||= {})[${JSON.stringify(name)}] = ${JSON.stringify(meta)};\n` +
-    `window.TERRAIN[${JSON.stringify(name)}].heights = "${Buffer.from(heights.buffer).toString('base64')}";\n`,
-);
+// Heights are base64 of little-endian 16-bit values.
+const data = {
+  size: N, sizeKm, min: Math.round(min), max: Math.round(max),
+  summit: toGrid({ lat: lat0, lon: lon0 }).map(round), route, camps,
+  heights: Buffer.from(heights.buffer).toString('base64'),
+};
+await fs.mkdir(path.join(root, 'public/terrain'), { recursive: true });
+await fs.writeFile(path.join(root, `public/terrain/${name}.json`), `${JSON.stringify(data)}\n`);
 
 console.log(`${name}: ${sizeKm} km square, ${Math.round(min)}-${Math.round(max)} m, summit reads ${summitMetres} m in the data (moved ${snapped} m to the high point)`);
 waypoints.forEach((p, i) => (p.label || waypoints.length <= 20) && console.log(`  ${String(i).padStart(2)} ${Math.round(elevation(p.lat, p.lon))} m  ${p.label ?? ''}`));
