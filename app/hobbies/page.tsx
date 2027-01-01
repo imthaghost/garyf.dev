@@ -20,7 +20,7 @@ export default function Hobbies() {
         <h2 className="section-title" id="mountaineering-title">Mountaineering</h2>
         <p className="prose-sm">Mountains I’ve climbed, each drawn from real elevation data with the route to the top. Kazbek in the Caucasus, and the Tatras above Zakopane.</p>
         <Mountains />
-        <p className="made">How it’s drawn: a Node script turns open elevation data and each route into a height grid, and three.js draws that grid in the page as a contour map. <a href="https://github.com/imthaghost/garyf.dev/blob/master/scripts/make-terrain.mjs">Read the script</a>.</p>
+        <p className="made">How it’s drawn: a Node script turns open elevation data and each route into a height grid, and three.js draws that grid in the page as a contour map. <a href="https://github.com/imthaghost/garyf.dev/blob/main/scripts/make-terrain.mjs">Read the script</a>.</p>
         <noscript><p className="prose-sm">The mountain is drawn with JavaScript, which is turned off in this browser.</p></noscript>
       </section>
     </>
