@@ -1,12 +1,10 @@
-// A layered relief model cut from the site's own elevation data (data/terrain):
+// A layered relief model cut from the site's own elevation data (public/terrain):
 // the heights are sliced into contour rings, one ring per sheet of the model.
 import { readFileSync } from "node:fs";
-import vm from "node:vm";
 
 export function loadTerrain(id) {
-  const window = {};
-  vm.runInNewContext(readFileSync(new URL(`../../data/terrain/${id}.js`, import.meta.url), "utf8"), { window });
-  const t = window.TERRAIN[id], bytes = Buffer.from(t.heights, "base64"), n = t.size;
+  const t = JSON.parse(readFileSync(new URL(`../../public/terrain/${id}.json`, import.meta.url), "utf8"));
+  const bytes = Buffer.from(t.heights, "base64"), n = t.size;
   const metres = Float64Array.from({ length: n * n }, (_, i) => t.min + (bytes.readUInt16LE(i * 2) / 65535) * (t.max - t.min));
   return { ...t, metres };
 }

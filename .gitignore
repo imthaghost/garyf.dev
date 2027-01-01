@@ -3,6 +3,13 @@
 
 # Enviornment Stuff
 .env
+.env*.local
 
 # JetBrains Stuff
 .idea
+
+# Next.js
+node_modules
+.next
+next-env.d.ts
+*.tsbuildinfo
